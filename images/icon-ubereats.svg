@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Uber Eats">
+  <rect width="72" height="72" rx="18" fill="#0a0a0a"/>
+  <path d="M17 21h13v20c0 5 3 8 7 8s7-3 7-8V21h11v20c0 12-8 20-19 20s-19-8-19-20V21z" fill="#fffaf4"/>
+  <path d="M47 49h11v12H47z" fill="#06c167"/>
+</svg>

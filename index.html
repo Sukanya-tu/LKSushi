@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L&amp;K Sushi Pickup</title>
+    <meta
+      name="description"
+      content="Order fresh sushi online from L&amp;K Sushi for pickup at 614 18th Ave N, Nashville."
+    />
+    <link rel="stylesheet" href="styles.css?v=about-gold-polish" />
+  </head>
+  <body>
+    <header class="topbar" data-topbar>
+      <a class="brand" href="#home" aria-label="L&K Sushi home">
+        <img src="images/logo-transparent.png" alt="L&K Sushi logo" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#partners">Apps</a>
+      </nav>
+
+      <button class="cart-icon-button" type="button" data-open-cart aria-label="Open cart">
+        <span class="bag-icon" aria-hidden="true"></span>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero-shell" aria-label="Pickup ordering hero">
+        <img
+          class="hero-poster"
+          src="images/hero-sushi.webp"
+          alt="Fresh sushi platter ready for pickup"
+        />
+        <div class="hero-scrim"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Pickup only in Nashville</p>
+          <h1>L&amp;K Sushi Pickup</h1>
+          <p class="hero-copy">
+            Order online, choose a pickup time, pay ahead, and collect your food
+            at the counter.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">Order pickup</a>
+            <button class="button button-ghost" type="button" data-play-video>
+              Play video
+            </button>
+          </div>
+        </div>
+
+        <div class="pickup-status" aria-label="Pickup status">
+          <span>614 18th Ave N</span>
+          <strong>25 to 35 min pickup window</strong>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="about-copy">
+          <p class="eyebrow">About L&amp;K Sushi</p>
+          <h2>Small kitchen, big sushi energy.</h2>
+          <p>
+            L&amp;K Sushi is focused on fresh rolls, rice bowls, appetizers, and
+            combo boxes made for pickup. The experience is direct: order ahead,
+            get your pickup time, and grab your food at the counter.
+          </p>
+          <div class="about-stats" aria-label="Restaurant highlights">
+            <span><strong>Pickup only</strong>No dine-in seating</span>
+            <span><strong>Fresh packed</strong>Built for the ride home</span>
+            <span><strong>614 18th Ave N</strong>Nashville, Tennessee</span>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="images/about.jpg" alt="L&K Sushi team member holding fresh sushi" />
+        </div>
+      </section>
+
+      <section class="pickup-flow" aria-label="Pickup ordering flow">
+        <div class="pickup-flow-image">
+          <img src="images/shrimp-rice.webp" alt="Shrimp fried rice ready for pickup" />
+        </div>
+        <div class="pickup-flow-copy">
+          <p class="eyebrow">Pickup flow</p>
+          <h2>Order online, pick up fresh.</h2>
+          <div class="flow-steps">
+            <article>
+              <span>1</span>
+              <div>
+                <h3>Choose from the menu</h3>
+                <p>Use the category list to find rolls, bowls, appetizers, desserts, and drinks faster.</p>
+              </div>
+            </article>
+            <article>
+              <span>2</span>
+              <div>
+                <h3>Set pickup details</h3>
+                <p>Add name, phone, pickup time, and kitchen notes in the cart drawer.</p>
+              </div>
+            </article>
+            <article>
+              <span>3</span>
+              <div>
+                <h3>Pick up at the counter</h3>
+                <p>Come to 614 18th Ave N when the order is ready. No dine-in seating needed.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="menu-heading">
+          <div>
+            <p class="eyebrow">Menu from Midtown Foods</p>
+            <h2>Pick a category, then choose food.</h2>
+          </div>
+          <p>
+            Menu names and prices are based on the public L&amp;K Sushi menu on
+            MidtownFoods. Final pricing can be adjusted before launch.
+          </p>
+        </div>
+
+        <div class="menu-layout">
+          <aside class="category-panel" aria-label="Food categories">
+            <div class="category-title">Categories</div>
+            <div class="category-list" data-category-nav></div>
+          </aside>
+
+          <div class="menu-results">
+            <div class="menu-summary" data-menu-summary></div>
+            <div class="menu-grid" data-menu-grid></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials" id="testimonials">
+        <div class="section-heading reviews-heading">
+          <div>
+            <p class="eyebrow">Testimonials</p>
+            <h2>Pickup reviews that feel quick to scan.</h2>
+          </div>
+          <div class="review-actions">
+            <a class="review-link" href="https://www.yelp.com/biz/l-and-k-sushi-nashville" target="_blank" rel="noreferrer">
+              <span class="review-badge">Y</span>
+              Yelp reviews
+            </a>
+            <div class="testimonial-controls" aria-label="Testimonial carousel controls">
+              <button type="button" data-testimonial-prev aria-label="Previous testimonial">&#8592;</button>
+              <button type="button" data-testimonial-next aria-label="Next testimonial">&#8594;</button>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-carousel" data-testimonial-carousel tabindex="0" aria-label="Customer testimonials">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 star review">
+              <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <strong>5.0</strong>
+            </div>
+            <p>
+              The pickup flow is simple, and the sushi boxes look premium enough
+              for a weeknight dinner or a small office order.
+            </p>
+            <footer>
+              <strong>Local customer</strong>
+              <span>June 2026</span>
+            </footer>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 star review">
+              <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <strong>5.0</strong>
+            </div>
+            <p>
+              I like seeing the food first, picking a category, and opening the
+              cart only when I am ready to check out.
+            </p>
+            <footer>
+              <strong>Pickup regular</strong>
+              <span>May 2026</span>
+            </footer>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 star review">
+              <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <strong>5.0</strong>
+            </div>
+            <p>
+              Clear pickup-only messaging helps set expectations before the
+              customer places an order.
+            </p>
+            <footer>
+              <strong>Nashville diner</strong>
+              <span>April 2026</span>
+            </footer>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 star review">
+              <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <strong>5.0</strong>
+            </div>
+            <p>
+              The menu categories make it easy to jump straight to maki rolls,
+              poke bowls, or desserts without scrolling forever.
+            </p>
+            <footer>
+              <strong>Lunch pickup guest</strong>
+              <span>March 2026</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact and location</p>
+          <h2>Pick up at 614 18th Ave N.</h2>
+          <p>
+            L&amp;K Sushi is built for online pickup. Place your order, wait for
+            the pickup window, then come to the counter.
+          </p>
+          <div class="contact-list">
+            <span><strong>Address</strong>614 18th Ave N, Nashville, TN</span>
+            <span><strong>Service</strong>Pickup only, no dine-in seating</span>
+            <span><strong>Order window</strong>About 25 to 35 minutes in this demo</span>
+          </div>
+        </div>
+        <div class="map-panel">
+          <iframe
+            title="Map to L&amp;K Sushi"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=614%2018th%20Ave%20N%2C%20Nashville%2C%20TN&output=embed"
+          ></iframe>
+        </div>
+      </section>
+
+      <section class="partners" id="partners">
+        <div>
+          <p class="eyebrow">Order and social links</p>
+          <h2>Order through the apps customers already use.</h2>
+        </div>
+        <div class="partner-grid">
+          <a class="partner-tile" href="https://midtownfoodsnsh.com/s/l-and-k-sushi/614-18th-ave-n-nashville/42f0bb7b-6786-47da-8a7a-2c35d85c7c5a" target="_blank" rel="noreferrer">
+            <span class="brand-mark brand-logo">
+              <img src="images/icon-midtown.svg" alt="" aria-hidden="true" />
+            </span>
+            <strong>Midtown Foods</strong>
+          </a>
+          <a class="partner-tile" href="https://www.order.store/store/l%26k-sushi-614-18th-ave-n/SjWWH6UkV0yLTP6tv3T4Bw" target="_blank" rel="noreferrer">
+            <span class="brand-mark brand-logo">
+              <img src="images/icon-ubereats.svg" alt="" aria-hidden="true" />
+            </span>
+            <strong>Uber Eats</strong>
+          </a>
+          <a class="partner-tile" href="https://www.grubhub.com/restaurant/lk-sushi-614-18th-avenue-n-nashville/10716160?msockid=24a34d04e3fd680c16345896e2ea69f9" target="_blank" rel="noreferrer">
+            <span class="brand-mark brand-logo">
+              <img src="images/icon-grubhub.svg" alt="" aria-hidden="true" />
+            </span>
+            <strong>Grubhub</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <button class="floating-cart" type="button" data-open-cart aria-label="Open cart">
+      <span class="bag-icon" aria-hidden="true"></span>
+      <span data-cart-count>0</span>
+    </button>
+
+      <div class="toast" data-toast aria-live="polite"></div>
+
+    <div class="video-overlay" data-video-overlay aria-hidden="true">
+      <div class="video-card" role="dialog" aria-modal="true" aria-label="L&K Sushi video preview">
+        <button class="video-close" type="button" data-close-video aria-label="Close video">X</button>
+        <video
+          class="hero-video"
+          muted
+          playsinline
+          controls
+          preload="metadata"
+          poster="images/hero-sushi.webp"
+          aria-label="Sushi pickup food video"
+        >
+          <source src="images/hero-loop.webm" type="video/webm" />
+        </video>
+      </div>
+    </div>
+
+    <div class="cart-overlay" data-cart-overlay></div>
+    <aside class="cart-drawer" data-cart-drawer aria-hidden="true" aria-label="Pickup cart">
+      <div class="drawer-head">
+        <div>
+          <p class="eyebrow">Pickup cart</p>
+          <h2>Your order</h2>
+        </div>
+        <button class="drawer-close" type="button" data-close-cart aria-label="Close cart">X</button>
+      </div>
+
+      <div class="cart-empty" data-empty-cart>
+        <strong>Your cart is waiting.</strong>
+        <span>Add a roll, bowl, combo, or starter to start a pickup order.</span>
+      </div>
+
+      <div class="cart-items" data-cart-items></div>
+
+      <div class="cart-total-panel">
+        <div>
+          <span>Subtotal</span>
+          <strong data-subtotal>$0.00</strong>
+        </div>
+        <div>
+          <span>Estimated tax</span>
+          <strong data-tax>$0.00</strong>
+        </div>
+        <div class="grand-total">
+          <span>Total</span>
+          <strong data-total>$0.00</strong>
+        </div>
+      </div>
+
+      <form class="checkout-form" data-checkout-form>
+        <fieldset>
+          <legend>Pickup details</legend>
+          <label>
+            Name
+            <input name="customerName" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Phone
+            <input name="phone" type="tel" autocomplete="tel" inputmode="tel" required />
+          </label>
+          <label>
+            Pickup time
+            <select name="pickupTime" data-pickup-time required></select>
+          </label>
+          <label>
+            Kitchen note
+            <textarea name="notes" rows="3" placeholder="Sauce on side, allergy notes, no wasabi"></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Payment preview</legend>
+          <div class="pay-options">
+            <label>
+              <input type="radio" name="payment" value="card" checked />
+              Card online
+            </label>
+            <label>
+              <input type="radio" name="payment" value="counter" />
+              Pay at pickup
+            </label>
+          </div>
+          <p class="payment-note">
+            Demo checkout. Connect Stripe, Square, Toast, or another processor
+            before accepting live payments.
+          </p>
+        </fieldset>
+
+        <button class="button button-primary checkout-button" type="submit">
+          Place pickup order
+        </button>
+        <p class="form-status" data-form-status></p>
+      </form>
+    </aside>
+
+    <div class="receipt-modal" data-receipt-modal aria-hidden="true">
+      <div class="receipt-card" role="dialog" aria-modal="true" aria-labelledby="receiptTitle">
+        <button class="drawer-close" type="button" data-close-receipt aria-label="Close receipt">X</button>
+        <p class="eyebrow">Pickup confirmed</p>
+        <h2 id="receiptTitle">Order received</h2>
+        <div class="receipt-lines" data-receipt-lines></div>
+        <button class="button button-primary" type="button" data-new-order>
+          Start new order
+        </button>
+      </div>
+    </div>
+
+    <footer class="site-footer" id="footer">
+      <div class="footer-main">
+        <a class="footer-brand" href="#home" aria-label="L&K Sushi home">
+          <img src="images/logo-transparent.png" alt="L&K Sushi logo" />
+          <span>
+            <strong>L&amp;K Sushi</strong>
+            <em>Pickup only in Nashville</em>
+          </span>
+        </a>
+        <div class="footer-columns">
+          <div>
+            <strong>Visit</strong>
+            <span>614 18th Ave N</span>
+            <span>Nashville, TN</span>
+          </div>
+          <div>
+            <strong>Order apps</strong>
+            <a href="https://midtownfoodsnsh.com/s/l-and-k-sushi/614-18th-ave-n-nashville/42f0bb7b-6786-47da-8a7a-2c35d85c7c5a" target="_blank" rel="noreferrer">Midtown Foods</a>
+            <a href="https://www.order.store/store/l%26k-sushi-614-18th-ave-n/SjWWH6UkV0yLTP6tv3T4Bw" target="_blank" rel="noreferrer">Uber Eats</a>
+            <a href="https://www.grubhub.com/restaurant/lk-sushi-614-18th-avenue-n-nashville/10716160?msockid=24a34d04e3fd680c16345896e2ea69f9" target="_blank" rel="noreferrer">Grubhub</a>
+          </div>
+          <div>
+            <strong>Follow</strong>
+            <div class="footer-socials">
+              <a href="https://www.facebook.com/p/Lksushi-61575041681798/" target="_blank" rel="noreferrer" aria-label="Facebook">
+                <img src="images/icon-facebook.svg" alt="" aria-hidden="true" />
+              </a>
+              <a href="https://www.tiktok.com/@lk.sushi8?t=zt-8vcwsqnznvk&amp;_r=1" target="_blank" rel="noreferrer" aria-label="TikTok">
+                <img src="images/icon-tiktok.svg" alt="" aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 L&amp;K Sushi. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <script src="script.js?v=calm-video-about"></script>
+  </body>
+</html>
